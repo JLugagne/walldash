@@ -5,6 +5,12 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 10
+    ignore:
+      # egauth v0.17+ is a breaking redesign that invalidates every v0.16 session. Walldash
+      # devices have no other credential, so upgrading would force every device to re-enroll.
+      # Stay on v0.16.x until egauth can import v0.16 sessions.
+      - dependency-name: "github.com/JLugagne/egauth"
+        versions: [">= 0.17.0"]
   - package-ecosystem: npm
     directory: "/frontend"
     schedule:
