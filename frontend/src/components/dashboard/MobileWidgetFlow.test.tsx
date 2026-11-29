@@ -44,7 +44,9 @@ function renderFlow(widgets: Widget[]) {
 }
 
 function flowCells(container: HTMLElement): HTMLElement[] {
-  return Array.from(container.querySelectorAll<HTMLElement>('div[style*="grid-column"]'))
+  // Select the grid's direct children rather than matching the serialized style
+  // attribute: jsdom >= 31 (like browsers) folds grid-column/grid-row into grid-area.
+  return Array.from(container.querySelectorAll<HTMLElement>('.grid > div'))
 }
 
 describe('MobileWidgetFlow', () => {
