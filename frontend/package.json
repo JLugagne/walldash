@@ -16,7 +16,7 @@
     "@react-three/fiber": "^9.8.2",
     "@tailwindcss/vite": "^4.3.5",
     "@types/three": "^0.187.0",
-    "lucide-react": "^1.84.0",
+    "lucide-react": "^1.86.0",
     "polygon-clipping": "^0.15.7",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
