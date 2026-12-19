@@ -20,7 +20,7 @@
     "polygon-clipping": "^0.15.7",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-router-dom": "^7.18.7",
+    "react-router-dom": "^7.18.8",
     "tailwindcss": "^4.3.5",
     "three": "^0.187.0"
   },
